@@ -20,6 +20,7 @@ A fast, addictive color block puzzle game for Android.
 
 <picture>
 <img src="https://img.shields.io/badge/PLATFORM-ANDROID-1b1f2e?style=flat-square&logo=android&logoColor=C9A24D&labelColor=08090c" alt="Platform: Android">
+<img src="https://img.shields.io/badge/CATEGORY-Puzzle Game-1b1f2e?style=flat-square&labelColor=08090c" alt="Category: Puzzle Game">
 <img src="https://img.shields.io/badge/BUILT%20BY-AFTERHYPE-1b1f2e?style=flat-square&labelColor=08090c&logoColor=C9A24D" alt="Built by AfterHype">
 </picture>
 <br>
