@@ -114,9 +114,7 @@ Please review the policies that apply to Block Crush.
 
 <br>
 
-## Developer
-
-## Developer
+## Company
 
 **AfterHype** is a digital app and game studio designing and building clean, accessible, and reliable mobile apps, interactive games, and modern web software.
 
